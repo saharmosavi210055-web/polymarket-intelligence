@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-06-30">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="score" type="double" />
+      <attribute id="1" title="momentum" type="double" />
+      <attribute id="2" title="confidence" type="double" />
+      <attribute id="3" title="rating" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Big Tech" label="Big Tech">
+        <attvalues>
+          <attvalue for="0" value="72.81" />
+          <attvalue for="1" value="4.014" />
+          <attvalue for="2" value="100.0" />
+          <attvalue for="3" value="AAA" />
+        </attvalues>
+      </node>
+      <node id="China/Taiwan" label="China/Taiwan">
+        <attvalues>
+          <attvalue for="0" value="38.89" />
+          <attvalue for="1" value="2.161" />
+          <attvalue for="2" value="37.62" />
+          <attvalue for="3" value="AA" />
+        </attvalues>
+      </node>
+      <node id="World Cup" label="World Cup">
+        <attvalues>
+          <attvalue for="0" value="60.52" />
+          <attvalue for="1" value="2.973" />
+          <attvalue for="2" value="53.98" />
+          <attvalue for="3" value="A" />
+        </attvalues>
+      </node>
+      <node id="AI" label="AI">
+        <attvalues>
+          <attvalue for="0" value="37.21" />
+          <attvalue for="1" value="1.215" />
+          <attvalue for="2" value="28.67" />
+          <attvalue for="3" value="BBB" />
+        </attvalues>
+      </node>
+      <node id="Russia/Ukraine" label="Russia/Ukraine">
+        <attvalues>
+          <attvalue for="0" value="27.4" />
+          <attvalue for="1" value="0.895" />
+          <attvalue for="2" value="23.22" />
+          <attvalue for="3" value="BB" />
+        </attvalues>
+      </node>
+      <node id="James Bond" label="James Bond">
+        <attvalues>
+          <attvalue for="0" value="24.01" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="18.98" />
+          <attvalue for="3" value="B" />
+        </attvalues>
+      </node>
+      <node id="US Politics" label="US Politics">
+        <attvalues>
+          <attvalue for="0" value="39.6" />
+          <attvalue for="1" value="0.153" />
+          <attvalue for="2" value="16.61" />
+          <attvalue for="3" value="C" />
+        </attvalues>
+      </node>
+      <node id="Crypto" label="Crypto">
+        <attvalues>
+          <attvalue for="0" value="22.73" />
+          <attvalue for="1" value="0.762" />
+          <attvalue for="2" value="10.86" />
+          <attvalue for="3" value="C" />
+        </attvalues>
+      </node>
+      <node id="Middle East" label="Middle East">
+        <attvalues>
+          <attvalue for="0" value="15.39" />
+          <attvalue for="1" value="0.637" />
+          <attvalue for="2" value="4.55" />
+          <attvalue for="3" value="C" />
+        </attvalues>
+      </node>
+      <node id="Trump" label="Trump">
+        <attvalues>
+          <attvalue for="0" value="13.14" />
+          <attvalue for="1" value="0.225" />
+          <attvalue for="2" value="1.66" />
+          <attvalue for="3" value="C" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Big Tech" target="World Cup" id="0" weight="77.3" />
+      <edge source="China/Taiwan" target="World Cup" id="1" weight="70.25" />
+      <edge source="China/Taiwan" target="AI" id="2" weight="88.86" />
+      <edge source="China/Taiwan" target="Russia/Ukraine" id="3" weight="75.85" />
+      <edge source="China/Taiwan" target="James Bond" id="4" weight="71.51" />
+      <edge source="China/Taiwan" target="US Politics" id="5" weight="79.21" />
+      <edge source="China/Taiwan" target="Crypto" id="6" weight="69.85" />
+      <edge source="China/Taiwan" target="Middle East" id="7" weight="61.26" />
+      <edge source="AI" target="Russia/Ukraine" id="8" weight="86.99" />
+      <edge source="AI" target="James Bond" id="9" weight="82.65" />
+      <edge source="AI" target="US Politics" id="10" weight="86.99" />
+      <edge source="AI" target="Crypto" id="11" weight="80.99" />
+      <edge source="AI" target="Middle East" id="12" weight="72.4" />
+      <edge source="AI" target="Trump" id="13" weight="66.03" />
+      <edge source="Russia/Ukraine" target="James Bond" id="14" weight="95.66" />
+      <edge source="Russia/Ukraine" target="US Politics" id="15" weight="80.38" />
+      <edge source="Russia/Ukraine" target="Crypto" id="16" weight="94.0" />
+      <edge source="Russia/Ukraine" target="Middle East" id="17" weight="85.41" />
+      <edge source="Russia/Ukraine" target="Trump" id="18" weight="79.04" />
+      <edge source="James Bond" target="US Politics" id="19" weight="77.94" />
+      <edge source="James Bond" target="Crypto" id="20" weight="98.34" />
+      <edge source="James Bond" target="Middle East" id="21" weight="89.75" />
+      <edge source="James Bond" target="Trump" id="22" weight="83.38" />
+      <edge source="US Politics" target="Crypto" id="23" weight="77.04" />
+      <edge source="US Politics" target="Middle East" id="24" weight="70.95" />
+      <edge source="US Politics" target="Trump" id="25" weight="72.82" />
+      <edge source="Crypto" target="Middle East" id="26" weight="91.41" />
+      <edge source="Crypto" target="Trump" id="27" weight="85.04" />
+      <edge source="Middle East" target="Trump" id="28" weight="93.63" />
+    </edges>
+  </graph>
+</gexf>

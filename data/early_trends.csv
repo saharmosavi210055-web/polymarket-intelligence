@@ -1,0 +1,11 @@
+Narrative,Rank,Score,Trend,Risk,Momentum (%),Acceleration,Confidence,Alert,Capital Flow,Forecast,Drivers,Early Trend Score,Stage,Signal
+Big Tech,1,72.81,Strong Bullish,High,4.014,3.27,81.5,🔥 Narrative Explosion,Capital Flowing IN,Likely to remain dominant.,"High momentum, Strong acceleration, Large market coverage, High trading volume",110.2933,Breakout,Strong Buy
+World Cup,2,60.52,Bullish,Medium,2.973,1.19,57.0,🚀 Momentum Spike,Capital Flowing IN,Likely to remain dominant.,"High momentum, Stable acceleration, Healthy market coverage, High trading volume",57.191849999999995,Building,Buy
+China/Taiwan,4,38.89,Strong Bullish,Medium,2.161,1.6,46.2,🚀 Momentum Spike,Capital Flowing IN,Moderate outlook.,"High momentum, Strong acceleration, Healthy market coverage, High trading volume",56.92045,Emerging,Buy
+Russia/Ukraine,6,27.4,Neutral,Medium,0.895,1.9,37.2,⚪ Normal,Neutral Flow,Moderate outlook.,"Strong acceleration, Healthy market coverage",56.90275,Building,Buy
+AI,5,37.21,Bullish,Medium,1.215,1.54,40.1,🟡 Watch,Neutral Flow,Moderate outlook.,"Positive momentum, Strong acceleration, Large market coverage, High trading volume",52.82375,Building,Watch
+James Bond,7,24.01,Neutral,Medium,0.8,1.73,33.3,⚪ Normal,Neutral Flow,Moderate outlook.,Strong acceleration,51.416999999999994,Building,Watch
+US Politics,3,39.6,Bearish,Low,0.153,0.88,29.4,🟡 Watch,Capital Flowing OUT,Moderate outlook.,"Large market coverage, High trading volume",35.87885,Weak,Ignore
+Crypto,8,22.73,Neutral,Low,0.762,0.88,24.0,⚪ Normal,Neutral Flow,Moderate outlook.,"Large market coverage, High trading volume",30.8889,Weak,Ignore
+Trump,10,13.14,Bearish,Low,0.225,0.9,16.7,⚪ Normal,Capital Flowing OUT,Weak outlook.,"Large market coverage, High trading volume",26.57425,Weak,Ignore
+Middle East,9,15.39,Neutral,Low,0.637,0.75,18.4,⚪ Normal,Neutral Flow,Weak outlook.,"Healthy market coverage, High trading volume",24.80465,Weak,Ignore

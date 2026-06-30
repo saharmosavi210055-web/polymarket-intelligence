@@ -1,0 +1,11 @@
+Narrative,Rank,Score,Momentum (%),Acceleration,Rotation Score,Rotation Status,Capital Flow,Trading Signal
+Big Tech,1,72.81,4.014,3.27,73.57,🔥 Emerging,Strong Inflow,BUY
+World Cup,2,60.52,2.973,1.19,50.97,🚀 Hot,Strong Inflow,BUY
+China/Taiwan,4,38.89,2.161,1.6,38.68,🟢 Stable,Strong Inflow,HOLD
+AI,5,37.21,1.215,1.54,31.09,🟢 Stable,Inflow,HOLD
+Russia/Ukraine,6,27.4,0.895,1.9,26.73,🟡 Cooling,Neutral,WATCH
+James Bond,7,24.01,0.8,1.73,23.85,🟡 Cooling,Neutral,WATCH
+US Politics,3,39.6,0.153,0.88,21.31,🟡 Cooling,Outflow,WATCH
+Crypto,8,22.73,0.762,0.88,18.83,🟡 Cooling,Neutral,WATCH
+Middle East,9,15.39,0.637,0.75,14.37,🔴 Fading,Neutral,SELL
+Trump,10,13.14,0.225,0.9,11.33,🔴 Fading,Outflow,SELL

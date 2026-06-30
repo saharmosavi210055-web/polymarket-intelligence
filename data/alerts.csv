@@ -1,0 +1,37 @@
+Narrative,Alert,Severity,Reason,Score,Momentum (%),Acceleration,Confidence,Risk
+Big Tech,🔥 Narrative Explosion,Critical,Momentum and acceleration extremely high.,72.81,4.01,3.27,100.0,0.0
+China/Taiwan,🔥 Narrative Explosion,Critical,Momentum and acceleration extremely high.,38.89,2.16,1.6,37.6,62.4
+Big Tech,🟢 BUY Signal,High,Trading engine generated BUY signal.,72.81,4.01,3.27,100.0,0.0
+Big Tech,🚀 Very Bullish,High,Forecast engine is strongly bullish.,72.81,4.01,3.27,100.0,0.0
+Big Tech,💰 Strong Capital Inflow,High,Large capital entering narrative.,72.81,4.01,3.27,100.0,0.0
+World Cup,🟢 BUY Signal,High,Trading engine generated BUY signal.,60.52,2.97,1.19,54.0,46.0
+China/Taiwan,🟢 BUY Signal,High,Trading engine generated BUY signal.,38.89,2.16,1.6,37.6,62.4
+Russia/Ukraine,🟢 BUY Signal,High,Trading engine generated BUY signal.,27.4,0.9,1.9,23.2,76.8
+Big Tech,👑 Dominant Narrative,Medium,Narrative dominates current market.,72.81,4.01,3.27,100.0,0.0
+Big Tech,⚡ Momentum Spike,Medium,Momentum rising rapidly.,72.81,4.01,3.27,100.0,0.0
+Big Tech,🚀 Acceleration Spike,Medium,Acceleration above normal.,72.81,4.01,3.27,100.0,0.0
+World Cup,💵 Capital Inflow,Medium,Positive money flow.,60.52,2.97,1.19,54.0,46.0
+World Cup,⚡ Momentum Spike,Medium,Momentum rising rapidly.,60.52,2.97,1.19,54.0,46.0
+China/Taiwan,📉 Bearish,Medium,Negative forecast.,38.89,2.16,1.6,37.6,62.4
+China/Taiwan,💵 Capital Inflow,Medium,Positive money flow.,38.89,2.16,1.6,37.6,62.4
+China/Taiwan,⚡ Momentum Spike,Medium,Momentum rising rapidly.,38.89,2.16,1.6,37.6,62.4
+China/Taiwan,💎 Hidden Opportunity,Medium,Momentum improving before score.,38.89,2.16,1.6,37.6,62.4
+AI,📉 Bearish,Medium,Negative forecast.,37.21,1.22,1.54,28.7,71.3
+AI,⚠ High Risk,Medium,Forecast engine detected elevated risk.,37.21,1.22,1.54,28.7,71.3
+Russia/Ukraine,📉 Bearish,Medium,Negative forecast.,27.4,0.9,1.9,23.2,76.8
+Russia/Ukraine,⚠ High Risk,Medium,Forecast engine detected elevated risk.,27.4,0.9,1.9,23.2,76.8
+James Bond,📉 Bearish,Medium,Negative forecast.,24.01,0.8,1.73,19.0,81.0
+James Bond,💸 Capital Outflow,Medium,Capital leaving narrative.,24.01,0.8,1.73,19.0,81.0
+James Bond,⚠ High Risk,Medium,Forecast engine detected elevated risk.,24.01,0.8,1.73,19.0,81.0
+US Politics,📉 Bearish,Medium,Negative forecast.,39.6,0.15,0.88,16.6,83.4
+US Politics,💸 Capital Outflow,Medium,Capital leaving narrative.,39.6,0.15,0.88,16.6,83.4
+US Politics,⚠ High Risk,Medium,Forecast engine detected elevated risk.,39.6,0.15,0.88,16.6,83.4
+Crypto,📉 Bearish,Medium,Negative forecast.,22.73,0.76,0.88,10.9,89.1
+Crypto,💸 Capital Outflow,Medium,Capital leaving narrative.,22.73,0.76,0.88,10.9,89.1
+Crypto,⚠ High Risk,Medium,Forecast engine detected elevated risk.,22.73,0.76,0.88,10.9,89.1
+Middle East,📉 Bearish,Medium,Negative forecast.,15.39,0.64,0.75,4.5,95.4
+Middle East,💸 Capital Outflow,Medium,Capital leaving narrative.,15.39,0.64,0.75,4.5,95.4
+Middle East,⚠ High Risk,Medium,Forecast engine detected elevated risk.,15.39,0.64,0.75,4.5,95.4
+Trump,📉 Bearish,Medium,Negative forecast.,13.14,0.23,0.9,1.7,98.3
+Trump,💸 Capital Outflow,Medium,Capital leaving narrative.,13.14,0.23,0.9,1.7,98.3
+Trump,⚠ High Risk,Medium,Forecast engine detected elevated risk.,13.14,0.23,0.9,1.7,98.3

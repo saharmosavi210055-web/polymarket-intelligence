@@ -1,0 +1,11 @@
+Rank,Narrative,Score,Momentum (%),Acceleration,Volume,Markets,Trend,Stage,Signal,Rating,Capital Flow,Leadership,Rotation Index,Alpha,Alpha Score,Opportunity,Conviction,Forecast,Forecast Score,Confidence,Risk,Master Score,Final Rating
+1,Big Tech,72.81,4.014,3.27,109873433.87969078,212,Strong Bullish,Breakout,Strong Buy,AAA,Strong Inflow,Leader,955.69,🔥 Alpha,259.65799,🔥 Explosive,★★★★★,Very Bullish,100.0,100.0,0.0,14,AAA
+4,China/Taiwan,38.89,2.161,1.6,230368884.9726045,114,Strong Bullish,Emerging,Buy,A,Inflow,Follower,134.47,🔥 Alpha,137.006135,🟢 Opportunity,★★★☆☆,Bearish,37.62,37.62,62.4,10,AA
+2,World Cup,60.52,2.973,1.19,2837441449.820274,64,Bullish,Building,Buy,AAA,Inflow,Leader,214.11,🟡 Watch,158.647555,🟢 Opportunity,★★★★☆,Neutral,53.98,53.98,46.0,9,A
+5,AI,37.21,1.215,1.54,550819403.4883797,742,Bullish,Building,Watch,BBB,Neutral,Follower,69.62,🟢 Early,103.147125,🟡 Watchlist,★★☆☆☆,Bearish,28.67,28.67,71.3,6,BBB
+6,Russia/Ukraine,27.4,0.895,1.9,52593740.818237975,71,Neutral,Building,Buy,BB,Neutral,Follower,46.59,🟡 Watch,100.520825,🟢 Opportunity,★☆☆☆☆,Bearish,23.22,23.22,76.8,4,BB
+7,James Bond,24.01,0.8,1.73,3220481.366477,15,Neutral,Building,Watch,BB,Outflow,Follower,33.23,🟡 Watch,90.6751,🟡 Watchlist,★☆☆☆☆,Bearish,18.98,18.98,81.0,3,B
+3,US Politics,39.6,0.153,0.88,2932899482.617913,1028,Bearish,Weak,Ignore,BB,Outflow,Follower,5.33,⚪ None,47.653655,🔴 Avoid,★☆☆☆☆,Bearish,16.61,16.61,83.4,1,C
+8,Crypto,22.73,0.762,0.88,311998621.0355782,507,Neutral,Weak,Ignore,B,Outflow,Follower,15.24,🟡 Watch,61.72667,🔴 Avoid,★☆☆☆☆,Bearish,10.86,10.86,89.1,1,C
+9,Middle East,15.39,0.637,0.75,179158230.4080271,97,Neutral,Weak,Ignore,B,Outflow,Lagging,7.35,🟡 Watch,50.751395,🔴 Avoid,★☆☆☆☆,Bearish,4.55,4.55,95.4,1,C
+10,Trump,13.14,0.225,0.9,128909700.72620684,181,Bearish,Weak,Ignore,B,Outflow,Lagging,2.66,⚪ None,41.072275000000005,🔴 Avoid,★☆☆☆☆,Bearish,1.66,1.66,98.3,0,C

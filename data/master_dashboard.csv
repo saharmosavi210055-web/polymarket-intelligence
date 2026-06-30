@@ -1,0 +1,11 @@
+Narrative,Rating,Final Score,Confidence,Trend,Stage,Signal,Rotation Index,Rotation State,Capital Flow,Leadership,Alpha,Alpha Score,Surprise,Master Score,Master Rank
+Big Tech,AAA,257.18099500000005,81.5,Strong Bullish,Breakout,Strong Buy,955.69,Leading,Strong Inflow,Leader,🔥 Alpha,259.65799,13.12578,14,1
+China/Taiwan,A,62.5380675,46.2,Strong Bullish,Emerging,Buy,134.47,Rising,Inflow,Follower,🔥 Alpha,137.006135,3.4576,10,2
+World Cup,AAA,89.8587775,57.0,Bullish,Building,Buy,214.11,Rising,Inflow,Leader,🟡 Watch,158.647555,3.53787,9,3
+AI,BBB,46.7565625,40.1,Bullish,Building,Watch,69.62,Stable,Neutral,Follower,🟢 Early,103.147125,1.8711,6,4
+Russia/Ukraine,BB,38.1134125,37.2,Neutral,Building,Buy,46.59,Stable,Neutral,Follower,🟡 Watch,100.520825,1.7005,4,5
+James Bond,BB,32.28755,33.3,Neutral,Building,Watch,33.23,Weak,Outflow,Follower,🟡 Watch,90.6751,1.384,3,6
+US Politics,BB,29.6378275,29.4,Bearish,Weak,Ignore,5.33,Weak,Outflow,Follower,⚪ None,47.653655,0.13464,1,7
+Crypto,B,22.773335,24.0,Neutral,Weak,Ignore,15.24,Weak,Outflow,Follower,🟡 Watch,61.72667,0.67056,1,8
+Middle East,B,15.9466975,18.4,Neutral,Weak,Ignore,7.35,Weak,Outflow,Lagging,🟡 Watch,50.751395,0.47775,1,9
+Trump,B,13.9491375,16.7,Bearish,Weak,Ignore,2.66,Weak,Outflow,Lagging,⚪ None,41.072275000000005,0.2025,0,10

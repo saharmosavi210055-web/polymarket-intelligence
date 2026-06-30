@@ -1,0 +1,11 @@
+Rank,Narrative,Score,Momentum (%),Acceleration,Volume,Markets,Confidence,Trend,Rotation Index,Capital Flow,Early Trend Score,Stage,Signal,Final Score,Rating,Leaderboard Rank,Opportunity Score,Opportunity,Risk,Conviction,Alpha Score,Alpha,Surprise
+1,Big Tech,72.81,4.014,3.27,109873433.87969078,212,81.5,Strong Bullish,955.69,Strong Inflow,110.2933,Breakout,Strong Buy,257.18099500000005,AAA,1,325.02467325000003,🔥 Explosive,Low,★★★★★,259.65799,🔥 Alpha,13.12578
+2,World Cup,60.52,2.973,1.19,2837441449.820274,64,57.0,Bullish,214.11,Inflow,57.19185,Building,Buy,89.8587775,AAA,2,99.970534625,🟢 Opportunity,Medium,★★★★☆,158.647555,🟡 Watch,3.53787
+4,China/Taiwan,38.89,2.161,1.6,230368884.9726045,114,46.2,Strong Bullish,134.47,Inflow,56.92045,Emerging,Buy,62.5380675,A,3,72.252436125,🟢 Opportunity,Medium,★★★☆☆,137.006135,🔥 Alpha,3.4576000000000002
+5,AI,37.21,1.215,1.54,550819403.4883797,742,40.1,Bullish,69.62,Neutral,52.82375,Building,Watch,46.7565625,BBB,4,51.514734375,🟡 Watchlist,High,★★☆☆☆,103.14712499999999,🟢 Early,1.8711000000000002
+6,Russia/Ukraine,27.4,0.895,1.9,52593740.818237975,71,37.2,Neutral,46.59,Neutral,56.90275,Building,Buy,38.1134125,BB,5,44.323381875,🟢 Opportunity,High,★☆☆☆☆,100.52082499999999,🟡 Watch,1.7005
+7,James Bond,24.01,0.8,1.73,3220481.366477,15,33.3,Neutral,33.23,Outflow,51.417,Building,Watch,32.28755,BB,6,37.4608925,🟡 Watchlist,High,★☆☆☆☆,90.6751,🟡 Watch,1.3840000000000001
+8,Crypto,22.73,0.762,0.88,311998621.0355782,507,24.0,Neutral,15.24,Outflow,30.8889,Weak,Ignore,22.773335,B,8,23.54089225,🔴 Avoid,High,★☆☆☆☆,61.72667,🟡 Watch,0.67056
+9,Middle East,15.39,0.637,0.75,179158230.4080271,97,18.4,Neutral,7.35,Outflow,24.80465,Weak,Ignore,15.9466975,B,9,16.932506625,🔴 Avoid,High,★☆☆☆☆,50.751395,🟡 Watch,0.47775
+3,US Politics,39.6,0.153,0.88,2932899482.617913,1028,29.4,Bearish,5.33,Outflow,35.87885,Weak,Ignore,29.6378275,BB,7,26.288952125,🔴 Avoid,High,★☆☆☆☆,47.653655,⚪ None,0.13464
+10,Trump,13.14,0.225,0.9,128909700.72620684,181,16.7,Bearish,2.66,Outflow,26.57425,Weak,Ignore,13.9491375,B,10,15.397760625,🔴 Avoid,High,★☆☆☆☆,41.072275000000005,⚪ None,0.2025
