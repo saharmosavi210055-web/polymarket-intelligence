@@ -1,6 +1,6 @@
 import streamlit as st
 
-from dashboard.utils.loader import (
+from utils.loader import (
     rankings,
     momentum,
     acceleration,
@@ -10,9 +10,8 @@ from dashboard.utils.loader import (
     forecast,
     alerts,
     history,
+    correlation,
 )
-
-from dashboard.utils.loader import correlation
 
 @st.cache_data(ttl=300)
 def get_correlation():
